@@ -1,0 +1,13 @@
+[package]
+name = "mirrors-and-lasers"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "mirrors-and-lasers"
+path = "src/main.rs"
+
+[dependencies]
